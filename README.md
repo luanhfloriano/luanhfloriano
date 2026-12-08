@@ -5,7 +5,7 @@
 
 ### Topics
 
-<img src="./assets/topic-arrow.svg" alt="" width="8" height="11" valign="middle">&#8288;&nbsp;Software&nbsp;Architecture &nbsp; <img src="./assets/topic-arrow.svg" alt="" width="8" height="11" valign="middle">&#8288;&nbsp;Microservices &nbsp; <img src="./assets/topic-arrow.svg" alt="" width="8" height="11" valign="middle">&#8288;&nbsp;Distributed&nbsp;Systems &nbsp; <img src="./assets/topic-arrow.svg" alt="" width="8" height="11" valign="middle">&#8288;&nbsp;Linux&nbsp;&amp;&nbsp;the&nbsp;Shell &nbsp; <img src="./assets/topic-arrow.svg" alt="" width="8" height="11" valign="middle">&#8288;&nbsp;Processes&nbsp;&amp;&nbsp;Logs &nbsp; <img src="./assets/topic-arrow.svg" alt="" width="8" height="11" valign="middle">&#8288;&nbsp;Shell&nbsp;Scripting &nbsp; <img src="./assets/topic-arrow.svg" alt="" width="8" height="11" valign="middle">&#8288;&nbsp;Cloud&nbsp;Computing
+<img src="./assets/topics/software-architecture.svg" alt="Software Architecture" width="149" height="21" valign="middle"> <img src="./assets/topics/microservices.svg" alt="Microservices" width="101" height="21" valign="middle"> <img src="./assets/topics/distributed-systems.svg" alt="Distributed Systems" width="141" height="21" valign="middle"> <img src="./assets/topics/linux-shell.svg" alt="Linux &amp; the Shell" width="116" height="21" valign="middle"> <img src="./assets/topics/processes-logs.svg" alt="Processes &amp; Logs" width="124" height="21" valign="middle"> <img src="./assets/topics/shell-scripting.svg" alt="Shell Scripting" width="110" height="21" valign="middle"> <img src="./assets/topics/cloud-computing.svg" alt="Cloud Computing" width="124" height="21" valign="middle">
 
 <img src="./assets/divider.svg" alt="" width="100%" height="1">
 
