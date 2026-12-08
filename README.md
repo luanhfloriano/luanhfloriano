@@ -3,9 +3,9 @@
   <img src="./assets/session-linux.svg" alt="Luan Floriano — Software Engineer. I’m a software engineering undergraduate focused on backend development. I build software to solve real-world problems and share what I learn along the way." width="100%">
 </picture>
 
-### Topics I Explore
+### Topics
 
-›&nbsp;Software&nbsp;Architecture &nbsp; ›&nbsp;Microservices &nbsp; ›&nbsp;Distributed&nbsp;Systems &nbsp; ›&nbsp;Linux&nbsp;&amp;&nbsp;the&nbsp;Shell &nbsp; ›&nbsp;Processes&nbsp;&amp;&nbsp;Logs &nbsp; ›&nbsp;Shell&nbsp;Scripting &nbsp; ›&nbsp;Cloud&nbsp;Computing
+<img src="./assets/topic-arrow.svg" alt="" width="8" height="11" valign="middle">&nbsp;Software&nbsp;Architecture &nbsp; <img src="./assets/topic-arrow.svg" alt="" width="8" height="11" valign="middle">&nbsp;Microservices &nbsp; <img src="./assets/topic-arrow.svg" alt="" width="8" height="11" valign="middle">&nbsp;Distributed&nbsp;Systems &nbsp; <img src="./assets/topic-arrow.svg" alt="" width="8" height="11" valign="middle">&nbsp;Linux&nbsp;&amp;&nbsp;the&nbsp;Shell &nbsp; <img src="./assets/topic-arrow.svg" alt="" width="8" height="11" valign="middle">&nbsp;Processes&nbsp;&amp;&nbsp;Logs &nbsp; <img src="./assets/topic-arrow.svg" alt="" width="8" height="11" valign="middle">&nbsp;Shell&nbsp;Scripting &nbsp; <img src="./assets/topic-arrow.svg" alt="" width="8" height="11" valign="middle">&nbsp;Cloud&nbsp;Computing
 
 <img src="./assets/divider.svg" alt="" width="100%" height="1">
 
