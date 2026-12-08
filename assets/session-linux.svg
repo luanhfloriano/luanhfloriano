@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="226" viewBox="0 0 760 226" role="img" aria-labelledby="title desc">
+  <title id="title">Luan Floriano — Software Engineer</title>
+  <desc id="desc">Luan Floriano — Software Engineer. I’m a software engineering undergraduate focused on backend development. I build software to solve real-world problems and share what I learn along the way.</desc>
+  <defs>
+    <radialGradient id="background" cx="82%" cy="0%" r="110%">
+      <stop stop-color="#122640"/><stop offset="1" stop-color="#111923"/>
+    </radialGradient>
+  </defs>
+  <style>
+    .cursor { animation: blink 1s step-end infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .cursor { animation: none; } }
+  </style>
+  <rect x=".5" y=".5" width="759" height="225" rx="10" fill="url(#background)" stroke="#34465b"/>
+  <path d="M1 42h758" stroke="#34465b"/>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+    <text x="24" y="26" font-size="13" fill="#aebac8">~/portfolio</text>
+    <text x="687" y="27" font-size="17" font-weight="700" fill="#f0f6fc">lhf<tspan fill="#58a6ff">s</tspan></text>
+    <text x="728" y="27" font-size="17" font-weight="700" fill="#58a6ff" class="cursor">_</text>
+    <text x="24" y="77" font-size="12" fill="#aebac8"><tspan fill="#58a6ff">$</tspan> cat README.md</text>
+    <text x="24" y="139" font-size="14" fill="#58a6ff">Software Engineer</text>
+  </g>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+    <text x="24" y="114" font-size="30" font-weight="700" fill="#f0f6fc">Luan Floriano</text>
+    <text x="24" y="174" font-size="15" fill="#aebac8">I’m a software engineering undergraduate focused on backend development. I build software</text>
+    <text x="24" y="197" font-size="15" fill="#aebac8">to solve real-world problems and share what I learn along the way.</text>
+  </g>
+</svg>
