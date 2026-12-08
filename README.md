@@ -5,7 +5,7 @@
 
 ### Topics I Explore
 
-› Software&nbsp;Architecture &nbsp; › Microservices &nbsp; › Distributed&nbsp;Systems &nbsp; › Linux&nbsp;&amp;&nbsp;the&nbsp;Shell &nbsp; › Processes&nbsp;&amp;&nbsp;Logs &nbsp; › Shell&nbsp;Scripting &nbsp; › Cloud&nbsp;Computing
+›&nbsp;Software&nbsp;Architecture &nbsp; ›&nbsp;Microservices &nbsp; ›&nbsp;Distributed&nbsp;Systems &nbsp; ›&nbsp;Linux&nbsp;&amp;&nbsp;the&nbsp;Shell &nbsp; ›&nbsp;Processes&nbsp;&amp;&nbsp;Logs &nbsp; ›&nbsp;Shell&nbsp;Scripting &nbsp; ›&nbsp;Cloud&nbsp;Computing
 
 <img src="./assets/divider.svg" alt="" width="100%" height="1">
 
